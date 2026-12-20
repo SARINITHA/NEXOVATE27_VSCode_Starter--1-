@@ -1,0 +1,115 @@
+.art {
+  overflow: hidden;
+  border: 1px solid #293d5b;
+  border-radius: 12px;
+  background: #070d1b;
+  box-shadow: 0 24px 70px #1264b733;
+}
+
+.art:before {
+  display: none;
+}
+
+.hero-visual {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.art small {
+  z-index: 1;
+  padding: 5px 8px;
+  border-radius: 3px;
+  background: #07101bd9;
+}
+
+.section-photo {
+  display: block;
+  width: 100%;
+  height: 190px;
+  margin-bottom: 18px;
+  border: 1px solid #30445f;
+  border-radius: 6px;
+  object-fit: cover;
+  object-position: center;
+  filter: saturate(0.9) contrast(1.05);
+}
+
+.contact-photo {
+  object-position: center 45%;
+}
+
+.schedule-photo {
+  height: 180px;
+}
+
+.visual {
+  overflow: hidden;
+  color: transparent;
+  font-size: 0;
+  background-color: #0c1527;
+  background-size: cover;
+  background-position: center;
+  transition: background-size 240ms ease, filter 240ms ease;
+}
+
+.card:hover .visual {
+  filter: brightness(1.15) saturate(1.12);
+}
+
+#eventsGrid .card:nth-child(1) .visual {
+  background-image: linear-gradient(180deg, #07101a12, #07101a66), url("assets/event-code.jpg");
+  background-position: center 48%;
+}
+
+#eventsGrid .card:nth-child(2) .visual {
+  background-image: linear-gradient(180deg, #07101a12, #07101a66), url("assets/event-uiux.jpg");
+  background-position: center 48%;
+}
+
+#eventsGrid .card:nth-child(3) .visual {
+  background-image: linear-gradient(180deg, #07101a12, #07101a66), url("assets/event-project.jpg");
+  background-position: center 48%;
+}
+
+#eventsGrid .card:nth-child(4) .visual {
+  background-image: linear-gradient(180deg, #07101a20, #07101a70), url("assets/event-quiz.jpg");
+  background-position: center 40%;
+}
+
+#eventsGrid .card:nth-child(5) .visual {
+  background-image: linear-gradient(180deg, #07101a12, #07101a66), url("assets/event-fun.jpg");
+  background-position: center 48%;
+}
+
+#eventsGrid .card:nth-child(6) .visual {
+  background-image: linear-gradient(180deg, #07101a25, #07101a75), url("assets/event-creative.jpg");
+  background-position: center 48%;
+}
+
+#workshopGrid .card:nth-child(1) .visual {
+  background-image: linear-gradient(180deg, #07101a12, #07101a66), url("assets/workshop-ai.jpg");
+  background-position: center 45%;
+}
+
+#workshopGrid .card:nth-child(2) .visual {
+  background-image: linear-gradient(180deg, #07101a12, #07101a66), url("assets/workshop-ux.jpg");
+  background-position: center 52%;
+}
+
+#workshopGrid .card:nth-child(3) .visual {
+  background-image: linear-gradient(180deg, #07101a12, #07101a66), url("assets/workshop-web.jpg");
+  background-position: center 48%;
+}
+
+@media (max-width: 750px) {
+  .section-photo {
+    height: 180px;
+  }
+
+  .schedule-photo {
+    height: 190px;
+  }
+}

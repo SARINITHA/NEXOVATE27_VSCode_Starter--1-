@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NEXOVATE'27</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="visuals.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">◈ NEXOVATE'27</a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#events">Events</a>
+    <a href="#workshops">Workshops</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn small" href="#register">Register Now ↗</a>
+</header>
+<main>
+  <section id="home" class="hero">
+    <div>
+      <label>✦ THE TECHNICAL SYMPOSIUM</label>
+      <h1>NEXOVATE’27</h1>
+      <h2>Innovate. Connect. Transform.</h2>
+      <p>Explore what's next in computing and design at a symposium hosted by the Department of Computer Science and Design, Kongu Engineering College.</p>
+      <p class="meta">▣ DATE: To be announced　　◈ VENUE: To be announced</p>
+      <a class="btn" href="#events">Explore Events →</a>
+      <a class="btn ghost" href="#register">Register Now ↗</a>
+    </div>
+    <div class="art">
+      <img class="hero-visual" src="assets/hero-core.svg" alt="Interconnected metallic loops glowing electric cyan and violet against a dark background">
+      <small>FIG. 01 / FLUX CORE　　2027 EDITION</small>
+    </div>
+    <div class="count">
+      <b>SYMPOSIUM COUNTDOWN</b>
+      <span>-- DAYS　　-- HOURS　　-- MINUTES　　-- SECONDS</span>
+      <p>The countdown starts when our date is announced.</p>
+    </div>
+  </section>
+  <section id="about">
+    <label>01 / ABOUT US</label>
+    <h2>About <em>NEXOVATE'27</em></h2>
+    <p>A meeting point for curious minds, bold ideas and emerging technology.</p>
+    <div class="cols">
+      <article class="panel">
+        <img class="section-photo about-photo" src="assets/about-collaboration.jpg" alt="Students collaborating around laptops on a technology project" loading="lazy" decoding="async">
+        <h3>Build what comes next.</h3>
+        <p>NEXOVATE'27 brings students, creators and technology enthusiasts together to learn, compete, collaborate and explore the future of computing and design.</p>
+      </article>
+      <article class="panel">
+        <h3>Learn</h3>
+        <p>Discover new tools, technologies and ideas.</p>
+        <h3>Connect</h3>
+        <p>Meet fellow innovators and build connections.</p>
+        <h3>Create</h3>
+        <p>Turn ideas into experiences through challenges.</p>
+      </article>
+    </div>
+  </section>
+  <section id="events">
+    <label>02 / COMPETE & CREATE</label>
+    <h2>Explore <em>Events</em></h2>
+    <p>Find your challenge. Bring your best ideas.</p>
+    <div class="filters">
+      <button data-filter="all">All</button>
+      <button data-filter="technical">Technical</button>
+      <button data-filter="non-technical">Non-Technical</button>
+    </div>
+    <div class="cards" id="eventsGrid"></div>
+  </section>
+  <section id="workshops">
+    <label>03 / HANDS-ON LEARNING</label>
+    <h2>Featured <em>Workshops</em></h2>
+    <p>Go beyond theory with guided, practical sessions.</p>
+    <div class="cards" id="workshopGrid"></div>
+  </section>
+  <section id="schedule">
+    <label>04 / PLAN YOUR DAY</label>
+    <h2>Event <em>Schedule</em></h2>
+    <p>The detailed schedule will be announced soon.</p>
+    <div class="cols">
+      <div class="panel" id="scheduleList"></div>
+      <div class="panel">
+        <img class="section-photo schedule-photo" src="assets/schedule.jpg" alt="Audience attending a technology conference under stage lighting" loading="lazy" decoding="async">
+        <h3>Stay tuned.</h3>
+        <p>Official date, venue and session timings will be updated here once confirmed.</p>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <label>05 / GET IN TOUCH</label>
+    <h2>Contact <em>Us</em></h2>
+    <div class="cols">
+      <div class="panel">
+        <img class="section-photo contact-photo" src="assets/contact.jpg" alt="Colleagues discussing a project while working at a laptop" loading="lazy" decoding="async">
+        <h3>Let's connect.</h3>
+        <p>Department of Computer Science and Design<br>Kongu Engineering College</p>
+        <p>Email: Official email to be announced</p>
+        <p>Venue: Kongu Engineering College, Perundurai</p>
+      </div>
+      <form class="panel" id="contactForm">
+        <label>Your name<input required name="name"></label>
+        <label>Email<input required type="email" name="email"></label>
+        <label>Message<textarea required name="message"></textarea></label>
+        <button class="btn">Send Message ↗</button>
+        <p id="contactMsg"></p>
+      </form>
+    </div>
+  </section>
+  <section id="register">
+    <label>06 / JOIN THE EXPERIENCE</label>
+    <h2>Register for <em>NEXOVATE'27</em></h2>
+    <p>Complete the form to submit your interest.</p>
+    <form class="panel form" id="registrationForm">
+      <h3>01 / Participant details</h3>
+      <div class="fields">
+        <label>Full name *<input name="fullName" required></label>
+        <label>Email address *<input name="email" type="email" required></label>
+        <label>Mobile number *<input name="phone" pattern="[0-9]{10}" placeholder="10 digits" required></label>
+        <label>College name *<input name="college" required></label>
+        <label>Department *<input name="department" required></label>
+        <label>Year of study *
+          <select name="year" required>
+            <option value="">Select year</option>
+            <option>I Year</option>
+            <option>II Year</option>
+            <option>III Year</option>
+            <option>IV Year</option>
+          </select>
+        </label>
+        <label>Register number<input name="registerNumber"></label>
+      </div>
+      <h3>02 / Event selection</h3>
+      <div class="fields">
+        <label>Choose event *
+          <select name="event" id="eventSelect" required>
+            <option value="">Select event</option>
+            <option>Code Sprint</option>
+            <option>UI/UX Challenge</option>
+            <option>Project Expo</option>
+            <option>Tech Quiz</option>
+            <option>Fun Arena</option>
+            <option>Creative Clash</option>
+            <option>AI & Emerging Tech</option>
+            <option>Creative Interface Lab</option>
+            <option>Web Development Lab</option>
+          </select>
+        </label>
+        <label>Participation type
+          <select name="participation" id="participation">
+            <option>Individual</option>
+            <option>Team</option>
+          </select>
+        </label>
+        <label>Team name<input name="teamName"></label>
+        <label id="countLabel" class="hide">Number of other team members
+          <select id="memberCount" name="memberCount">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+          </select>
+        </label>
+      </div>
+      <div id="members" class="fields"></div>
+      <label class="agree"><input type="checkbox" required> I confirm my details are correct and agree to follow the event guidelines.</label>
+      <button class="btn" type="submit">Submit Registration ↗</button>
+      <p id="formMsg" aria-live="polite"></p>
+    </form>
+    <div class="panel hide" id="success">
+      <h2>✓ Registration received!</h2>
+      <p id="successMsg"></p>
+      <button class="btn" onclick="print()">Print / Save Receipt</button>
+    </div>
+  </section>
+</main>
+<footer>
+  ◈ NEXOVATE'27
+  <span>Department of Computer Science and Design / Kongu Engineering College</span>
+  <span>© 2027</span>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
